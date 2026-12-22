@@ -1,0 +1,1 @@
+function lang(l){document.documentElement.lang=l;document.body.classList.toggle('tr',l==='tr');document.getElementById('de').setAttribute('aria-pressed',l==='de');document.getElementById('tr').setAttribute('aria-pressed',l==='tr')};document.getElementById('de').addEventListener('click',()=>lang('de'));document.getElementById('tr').addEventListener('click',()=>lang('tr'));
