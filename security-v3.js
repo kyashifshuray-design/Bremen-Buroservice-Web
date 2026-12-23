@@ -1,0 +1,1 @@
+function lang(l){document.documentElement.lang=l;for(const id of ['de','tr','bg'])document.getElementById(id).setAttribute('aria-pressed',String(id===l));}for(const id of ['de','tr','bg'])document.getElementById(id).addEventListener('click',()=>lang(id));
